@@ -1,0 +1,10 @@
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\bin\Debug\BTTL_4_2.exe.config
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\bin\Debug\BTTL_4_2.exe
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\bin\Debug\BTTL_4_2.pdb
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.csproj.AssemblyReference.cache
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.QLSV.resources
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.Properties.Resources.resources
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.csproj.GenerateResource.cache
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.exe
+C:\Users\Administrator\Source\Repos\BAITAPTRENLOP3\BTTL_4_2\obj\Debug\BTTL_4_2.pdb
